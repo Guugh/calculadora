@@ -1,8 +1,8 @@
-export function Button ({props}) {
+export function Button({children}) {
 
-    return(
+    return (
         <>
-            <button className="bg-indigo-400 border-solid border-indigo-500 border-5 rounded-md h-20 w-20 hover:bg-amber-500 transition m-10 flex justify-center items-center">{props}</button>
+            <button className="bg-gray-400 py-5 aspect-square rounded-3xl shadow-lg hover:brightness-70 hover:cursor-pointer active:brightness-50 transition-all duration-100 text-2xl">{children}</button>
         </>
     )
 }

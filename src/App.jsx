@@ -7,21 +7,41 @@ function App() {
 
   return (
     <>
-    <div class="grid place-items-center h-screen">
-        <div className="bg-indigo-300 h-200 w-150 border-solid border-indigo-500 border-10 rounded-md grid grid-cols-4 grid-rows-5 px-20 " > 
-            
-            <div className="col-span-4 bg-indigo-400 border-solid border-indigo-500 border-10 rounded-md m-10 h-20 flex items-center p-1 font-extrabold text-3xl">{visor}</div> 
-            <Button></Button><Button></Button><Button></Button><Button></Button><Button></Button><Button></Button><Button></Button><Button></Button><Button></Button><Button></Button><Button></Button><Button></Button><Button></Button><Button></Button><Button></Button><Button></Button>
-         </div>
-         
-    </div>
-         
-      
+      <div className="grid place-items-center h-screen bg-indigo-300">
+        <div className=" p-5 bg-white rounded-2xl">
+          <div className="grid grid-cols-4 grid-rows-5 gap-5">
 
-      
+            <Button>C</Button>
+            <Button>%</Button>
+            <Button>√</Button>
+            <Button>%</Button>
+            <Button>1</Button>
+            <Button>2</Button>
+            <Button>3</Button>
+            <Button>x</Button>
+            <Button>4</Button>
+            <Button>5</Button>
+            <Button>6</Button>
+            <Button>-</Button>
+            <Button>7</Button>
+            <Button>8</Button>
+            <Button>9</Button>
+            <Button>+</Button>
+            <Button>0</Button>
+            <Button>.</Button>
+            <Button>=</Button>
+          </div>
+        </div>
 
-    
-    
+
+      </div>
+
+
+
+
+
+
+
     </>
   )
 }
